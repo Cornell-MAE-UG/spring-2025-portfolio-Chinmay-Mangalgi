@@ -3,7 +3,7 @@ layout: project
 title: Sailboat Dynamics and Control
 description: MAE 3260 Final Group Work
 topics: System Dynamics (MAE 3260)
-image: /spring-2025-portfolio-Chinmay-Mangalgi/assets/images/boat.png
+image: /assets/images/boat.png
 ---
 
 <p>
