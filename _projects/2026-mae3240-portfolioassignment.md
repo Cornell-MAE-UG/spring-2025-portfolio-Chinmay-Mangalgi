@@ -11,6 +11,7 @@ This assignment was especially useful because it connected theory to practical t
 
 You can download the PDF of that question here:
 
-[Download the MAE 3240 HW5 Q1](/assets/mae3240.pdf){: .btn }
+[Download the MAE 3240 HW5 Q1]
+<iframe src="/assets/mae3240.pdf" width="100%" height="600px"></iframe>
 
 
