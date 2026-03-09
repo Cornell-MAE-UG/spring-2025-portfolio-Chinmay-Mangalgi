@@ -9,9 +9,7 @@ One homework problem I found interesting was the first homework problem from HW5
 This assignment was especially useful because it connected theory to practical thermal management applications. The final part of the problem, which analyzed a heat sink attached to a heater through a thermal resistance network, demonstrated how fins are used in real engineering systems to control temperatures. Understanding how to model conduction, contact resistance, and convection in a combined system is directly relevant to many mechanical engineering applications such as electronics cooling, heat exchangers, and energy systems. This problem strengthened my ability to break down complex heat transfer systems into manageable components and evaluate how design choices affect thermal performance, something which is needed as part of an engineer's repetoire.
 
 
-You can download the PDF of that question here:
-
-[Download the MAE 3240 HW5 Q1]
-<iframe src="/assets/mae3240.pdf" width="100%" height="600px"></iframe>
+You can view the PDF of that question below.
+<iframe src="{{ "/assets/mae3240.pdf" | relative_url }}" width="100%" height="600px"></iframe>
 
 
