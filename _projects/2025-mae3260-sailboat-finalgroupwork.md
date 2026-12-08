@@ -13,7 +13,7 @@ image: /assets/images/boat3.png
 </p>
 
 <figure>
-  <img src="/assets/images/sailboat_animation.gif"
+  <img src="{{ '/assets/images/sailboat_animation.gif' | relative_url }}"
        alt="Animation of the sailboat moving to a predetermined waypoint">
   <figcaption>
     MATLAB animation of the sailboat tracking a 45° heading waypoint under PD control.
@@ -21,7 +21,7 @@ image: /assets/images/boat3.png
 </figure>
 
 <figure>
-  <img src="/assets/images/mae3260final.png"
+  <img src="{{ '/assets/images/mae3260final.png' | relative_url }}"
        alt="System properties of the boat over time">
   <figcaption>
     Time histories of heading, yaw rate, forward speed, and rudder input. Note rudder saturation at 30 degrees. 
