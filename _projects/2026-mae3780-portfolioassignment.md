@@ -2,6 +2,7 @@
 layout: project
 title: "MAE 3780 Portfolio Assignment"
 description: "My contribution in making the robot"
+topics: Mechatronics (MAE 3780)
 ---
 
 This only talks about the contributions I made in building the robot, not what I did for each milestone.

@@ -165,7 +165,7 @@ image: /assets/images/cadmodel.png
 </figure>
 
 <p>
-  The FEM strain at the gauge location is approximately 1502&nbsp;με (microstrain), which alings with
+  The FEM strain at the gauge location is approximately 1502&nbsp;με (microstrain), which aligns with
   the theoretical bending-strain prediction from hand calculations.
 </p>
 
