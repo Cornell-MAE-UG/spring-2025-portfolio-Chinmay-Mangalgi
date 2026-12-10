@@ -12,11 +12,11 @@ imagecredit: CAD model of the final blade, lofted in Fusion through 20 airfoil s
 
 ### Project Overview
 
-In a three-person team, I designed, 3D printed, and wind-tunnel tested the blades for a small three-bladed wind turbine. The turbine spins at one fixed speed while the wind varies around 5 m/s, so we aimed for the highest average power over the full spread of wind speeds rather than tuning for a single one. The blades also had to stay under 152.4 mm long and 2000 rpm, keep their torque within what the test brake could absorb, and survive bending loads as printed resin.
+In a three-person team, we designed, 3D printed, and wind-tunnel tested the blades for a small fixed-speed wind turbine. The goal was the highest average power over winds around 5 m/s, within limits on blade length, rotor speed, brake torque, and printed-resin strength.
 
 ### Design Process
 
-We wrote a blade element momentum (BEM) model that predicts power from the blade's shape and its NACA 4412 airfoil, then used it to sweep 140 candidate rotors across rotor speed, design tip speed ratio, and minimum chord. The widest, slowest blades predicted the most power but needed more torque than the brake could hold, so we picked the best design inside that limit: 1600 rpm and a design tip speed ratio of 6, with a predicted mean power of 2.3 W. The final blade tapers from a 34.6 mm chord at the root to 10 mm at the tip, twists 27° along its length, and has a bending-stress safety factor of 7.8.
+We used a blade element momentum (BEM) model to sweep 140 candidate rotors. The best design within the brake's torque limit ran at 1600 rpm with a tip speed ratio of 6, for a predicted 2.3 W. The final NACA 4412 blade tapers from 34.6 mm to 10 mm in chord and twists 27° from root to tip.
 
 <figure>
   <img src="{{ '/assets/images/mae4272-design-sweep.png' | relative_url }}" alt="Grid of predicted mean power for 35 candidate rotors, with the selected 1600 rpm, tip speed ratio 6 design outlined">
@@ -25,7 +25,7 @@ We wrote a blade element momentum (BEM) model that predicts power from the blade
 
 ### Testing Summary
 
-We tested the printed rotor in a closed-loop wind tunnel on a magnetic particle brake. At each wind speed (3.2 to 4.0 m/s) we raised the brake load in steps until the rotor stalled, logging wind speed, rotor speed, and torque along the way, and a repeat run matched the first within about 2%. We had to stop at 4 m/s because the rotor started vibrating above 2000 rpm. The blade met every constraint, but it made only 0.225 W against the 1.52 W we predicted, and it stalled before reaching its design operating point. That gap was humbling. Rerunning the model with different inputs ruled out uniformly higher drag as the cause, and the data fit early flow separation instead: these small blades run at Reynolds numbers of only 10,000 to 30,000, and the airfoil data we had estimated for that range was far too optimistic. The course's reference rotor scored a similarly low power coefficient on the same rig, which suggests part of the gap comes from the scale or the torque measurement. For a second blade, I would first validate the model and the brake calibration against that reference rotor before designing anything new.
+We measured power curves in a closed-loop wind tunnel by loading the rotor with a magnetic particle brake until it stalled. The blade met every constraint but made 0.225 W against 1.52 W predicted. The data point to early flow separation at the very low Reynolds numbers these small blades see, which our estimated airfoil data missed. Next time, I would validate the model against the course's reference rotor before designing a new blade.
 
 <figure>
   <img src="{{ '/assets/images/mae4272-power-curves.png' | relative_url }}" alt="Measured brake power versus rotor speed, and power coefficient versus tip speed ratio compared with the model">
@@ -34,4 +34,5 @@ We tested the printed rotor in a closed-loop wind tunnel on a magnetic particle 
 
 ### My Contribution
 
-[ADD YOUR CONTRIBUTION: one or two sentences on what you worked on. The report splits the work into three roles: the CAD model, the blade-parameter table, and the test protocol.]
+I built the BEM model that predicted rotor power and torque, which we used to run the design sweep and set the final blade's chord, twist, and operating point.
+
