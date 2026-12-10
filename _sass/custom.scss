@@ -3,13 +3,14 @@
 // quiet ink-on-paper everywhere else.
 
 // ---------- Tokens ----------
-$paper:     #F5F6F4;
-$sheet:     #FFFFFF;
-$ink:       #1C2430;
-$graphite:  #5B6573;
-$rule:      #C9CED4;
-$grid:      #E3E7EA;
-$carnelian: #B31B1B;
+// Dark drafting board: deep slate paper, pale ink, a light Cornell red for links.
+$paper:     #151C25;
+$sheet:     #1C2531;
+$ink:       #E3E7EC;
+$graphite:  #9BA6B2;
+$rule:      #344150;
+$grid:      #1E2833;
+$carnelian: #EF7A73;
 
 $font-ui:   "Archivo", "Helvetica Neue", Arial, sans-serif;
 $font-text: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -62,6 +63,8 @@ $wide:    68rem;   // gallery and header
 
 html { -webkit-text-size-adjust: 100%; }
 
+html { background: $paper; color-scheme: dark; }
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -69,6 +72,7 @@ body {
   flex-direction: column;
   background: $paper;
   color: $ink;
+  color-scheme: dark;
   font-family: $font-text;
   font-size: 1.125rem;
   line-height: 1.65;
@@ -521,3 +525,6 @@ pre {
 @media (max-width: 640px) {
   .project-grid.is-recent { grid-template-columns: 1fr; }
 }
+
+// Take the glare off white CAD screenshots and plots on the dark page.
+.prose img, .project-hero img, .project-card-media img { filter: brightness(0.9); }
