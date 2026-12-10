@@ -268,3 +268,9 @@ footer {
 .project-figure figcaption a {
   color: inherit;
 }
+
+/* Keep in-page figures inside the content column */
+figure img {
+  max-width: 100%;
+  height: auto;
+}
