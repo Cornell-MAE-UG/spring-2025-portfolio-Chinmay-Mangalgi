@@ -137,7 +137,7 @@ strong { font-weight: 600; }
 }
 
 .site-nav {
-  max-width: $wide;
+  max-width: calc(#{$wide} + 3rem);
   margin: 0 auto;
   padding: 1.1rem 1.5rem;
   display: flex;
@@ -198,7 +198,7 @@ strong { font-weight: 600; }
   color: $graphite;
 
   p {
-    max-width: $wide;
+    max-width: calc(#{$wide} + 3rem);
     margin: 0 auto;
     padding: 1.4rem 1.5rem;
   }
@@ -514,3 +514,10 @@ pre {
 }
 
 .prose figure.is-narrow img { max-width: 30rem; }
+
+.home-about { max-width: $measure; }
+.project-grid.is-recent { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.project-card-empty { text-wrap: balance; }
+@media (max-width: 640px) {
+  .project-grid.is-recent { grid-template-columns: 1fr; }
+}

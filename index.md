@@ -16,7 +16,7 @@ wide: true
   <img class="home-photo" src="{{ '/assets/images/profile-pic.jpg' | relative_url }}" alt="Portrait of {{ site.name }}">
 </section>
 
-<div class="prose" markdown="1">
+<div class="prose home-about" markdown="1">
 
 ## About me
 
@@ -27,7 +27,7 @@ I'm a mechanical engineering student at Cornell University with a strong interes
 <h2 class="home-section-title">Recent projects</h2>
 
 {% assign recent = site.projects | reverse %}
-<ul class="project-grid">
+<ul class="project-grid is-recent">
   {% for project in recent limit: 3 %}
   {% assign thumb = project.thumb | default: project.image %}
   <li class="project-card">
