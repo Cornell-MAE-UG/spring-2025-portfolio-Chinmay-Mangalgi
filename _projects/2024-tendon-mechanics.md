@@ -1,13 +1,12 @@
 ---
 layout: project
 title: "Tendon Mechanical Testing Automation for Data Analysis"
-description: MATLAB Analysis
+description: Automated MATLAB analysis of tendon mechanical testing data
+hero: false
 topics: Research
 technologies: [MATLAB]
 image: /assets/images/1_marked.png
 ---
-
-## Tendon Mechanical Testing Automation (MATLAB)
 
 This project involved writing a MATLAB script to automate the analysis of mechanical testing data from supraspinatus tendon samples. The script processes raw load-displacement CSV data to compute stress-strain curves, extract mechanical properties, and visualize viscoelastic behavior through relaxation and hysteresis.
 

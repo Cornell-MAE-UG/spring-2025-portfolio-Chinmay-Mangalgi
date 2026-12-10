@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Flashlight CAD Rendering
-description: Advanced CAD Project
+description: Detailed CAD model of a tactical flashlight
 topics: Mechanical Synthesis (MAE 2250)
 technologies: [Autodesk Fusion]
 image: /assets/images/image_copy.png

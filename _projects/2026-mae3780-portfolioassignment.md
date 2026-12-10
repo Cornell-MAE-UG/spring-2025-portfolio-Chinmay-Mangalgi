@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "MAE 3780 Portfolio Assignment"
-description: "My contribution in making the robot"
+description: "Building the cube-collecting arms for a mechatronics robot"
 topics: Mechatronics (MAE 3780)
 ---
 

@@ -1,9 +1,10 @@
 ---
 layout: project
 title: Torque Wrench FEM Analysis
-description: MAE 3270 Final Project
+description: Strain-gauge torque wrench designed and verified with FEM
 topics: Mechanics of Materials (MAE 3270)
 image: /assets/images/cadmodel.png
+thumb: /assets/images/mae3270-thumb.png
 ---
 
 <p>

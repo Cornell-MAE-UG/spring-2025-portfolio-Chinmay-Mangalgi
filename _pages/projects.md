@@ -1,22 +1,29 @@
 ---
 layout: default
-title: Chinmay Mangalgi - Portfolio
+title: Projects | Chinmay Mangalgi
 permalink: /projects/
+wide: true
 ---
 
-<div class="gallery-container">
-<div class="project-gallery">
-    {% for project in site.projects %}
-      <div class="gallery-item">
-        <a href="{{ project.url | relative_url }}">
-          {% if project.image %}
-          <img src="{{ project.image | relative_url }}" alt="{{ project.title }}" />
-          {% else %}
-          <div class="gallery-placeholder"><span>{{ project.topics | default: project.description }}</span></div>
-          {% endif %}
-          <p>{{ project.title}}</p>
-        </a>
+<h1 class="page-title">Projects</h1>
+<p class="page-intro">Coursework and research in mechanical engineering, newest first.</p>
+
+{% assign projects = site.projects | reverse %}
+<ul class="project-grid">
+  {% for project in projects %}
+  {% assign thumb = project.thumb | default: project.image %}
+  <li class="project-card">
+    <a href="{{ project.url | relative_url }}">
+      <div class="project-card-media">
+        {% if thumb %}
+        <img src="{{ thumb | relative_url }}" alt="" loading="lazy">
+        {% else %}
+        <span class="project-card-empty">{{ project.topics | default: project.description }}</span>
+        {% endif %}
       </div>
-    {% endfor %}
-</div>
-</div>
+      <h2 class="project-card-title">{{ project.title }}</h2>
+      <p class="project-card-course">{{ project.description | default: project.topics }}</p>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
