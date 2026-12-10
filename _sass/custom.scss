@@ -245,3 +245,26 @@ footer {
 }
 
 
+
+/* Hero image with a caption/credit line (project pages) */
+.project-figure {
+  max-width: 300px;
+  box-shadow: none;
+}
+
+.project-figure img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-figure figcaption {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+.project-figure figcaption a {
+  color: inherit;
+}

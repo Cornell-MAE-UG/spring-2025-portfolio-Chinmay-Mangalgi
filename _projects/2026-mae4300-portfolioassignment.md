@@ -3,6 +3,9 @@ layout: project
 title: "MAE 4300 Portfolio Assignment"
 description: "An Ethical Analysis of the Boeing 737 MAX"
 topics: MAE 4300
+image: /assets/images/737max-et-avj.jpg
+imagealt: Ethiopian Airlines Boeing 737 MAX 8 ET-AVJ taking off
+imagecredit: 'Ethiopian Airlines 737 MAX 8 ET-AVJ, the aircraft lost as Flight 302, in February 2019. Photo: LLBG Spotter, <a href="https://commons.wikimedia.org/wiki/File:Ethiopian_Airlines_ET-AVJ_takeoff_from_TLV_(46461974574).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.'
 ---
 
 <div class="essay" markdown="1">
