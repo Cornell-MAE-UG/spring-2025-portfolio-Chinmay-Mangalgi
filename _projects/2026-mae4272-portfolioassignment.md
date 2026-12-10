@@ -25,7 +25,7 @@ We used a blade element momentum (BEM) model to sweep 140 candidate rotors. The 
 
 ### Testing Summary
 
-We measured power curves in a closed-loop wind tunnel by loading the rotor with a magnetic particle brake until it stalled. The blade met every constraint but made 0.225 W against 1.52 W predicted. The data point to early flow separation at the very low Reynolds numbers these small blades see, which our estimated airfoil data missed. Next time, I would validate the model against the course's reference rotor before designing a new blade.
+We measured power curves in a closed-loop wind tunnel by loading the rotor with a magnetic particle brake until it stalled. The blade met every constraint but made 0.225 W against 1.52 W predicted. The data point to early flow separation at the very low Reynolds numbers these small blades see, which our estimated airfoil data missed. Next time, I would check the model against the course's reference rotor before designing a new blade.
 
 <figure>
   <img src="{{ '/assets/images/mae4272-power-curves.png' | relative_url }}" alt="Measured brake power versus rotor speed, and power coefficient versus tip speed ratio compared with the model">
@@ -34,5 +34,5 @@ We measured power curves in a closed-loop wind tunnel by loading the rotor with 
 
 ### My Contribution
 
-I built the BEM model that predicted rotor power and torque, which we used to run the design sweep and set the final blade's chord, twist, and operating point.
+I built the BEM model that predicted rotor power and torque, which we used to run the design sweep and set the final blade's chord, twist, and operating point. I also made the model's assumptions, including steady, uniform flow across the rotor and the airfoil lift and drag data, which I had to estimate because published measurements don't go down to Reynolds numbers this low. That airfoil estimate turned out to be the weak point, and it's the first thing I'd fix on a second blade.
 
