@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Water Pump Dissection and Analysis Video
-description: Fluid Mechanical Dissection
+description: Disassembly and flow analysis of an engine-driven centrifugal pump
 topics: Fluid Mechanics (MAE 3230)
 image: /assets/images/pump.png
 ---

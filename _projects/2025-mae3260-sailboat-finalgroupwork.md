@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Sailboat Dynamics and Control
-description: MAE 3260 Final Group Work
+description: Nonlinear sailboat simulation with a PD heading controller
 topics: System Dynamics (MAE 3260)
 image: /assets/images/boat3.png
 ---

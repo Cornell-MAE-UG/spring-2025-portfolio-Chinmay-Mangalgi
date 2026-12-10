@@ -1,11 +1,12 @@
 ---
 layout: project
 title: "MAE 4272 Portfolio Assignment"
-description: "Blade Design Project"
+description: "Wind turbine blade design and wind-tunnel testing"
 topics: Fluids and Heat Transfer Laboratory (MAE 4272)
-image: /assets/images/mae4272-blade-cad.png
-imagealt: CAD model of the NACA 4412 wind turbine blade
-imagecredit: CAD model of the final blade, lofted in Fusion through 20 airfoil sections.
+image: /assets/images/mae4272-wind-turbine.jpg
+thumb: /assets/images/mae4272-blade-cad.png
+imagealt: Offshore three-blade wind turbines standing in the sea under a blue sky
+imagecredit: 'Offshore wind turbines at Thornton Bank, North Sea. Photo: Hans Hillewaert, <a href="https://commons.wikimedia.org/wiki/File:Windmills_D1-D4_(Thornton_Bank).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.'
 ---
 
 ## Wind Turbine Blade Design
@@ -18,7 +19,12 @@ In a three-person team, we designed, 3D printed, and wind-tunnel tested the blad
 
 We used a blade element momentum (BEM) model to sweep 140 candidate rotors. The best design within the brake's torque limit ran at 1600 rpm with a tip speed ratio of 6, for a predicted 2.3 W. The final NACA 4412 blade tapers from 34.6 mm to 10 mm in chord and twists 27° from root to tip.
 
-<figure>
+<figure class="is-narrow">
+  <img src="{{ '/assets/images/mae4272-blade-cad.png' | relative_url }}" alt="CAD model of the NACA 4412 wind turbine blade">
+  <figcaption>CAD model of the final blade, lofted in Fusion through 20 airfoil sections.</figcaption>
+</figure>
+
+<figure class="is-narrow">
   <img src="{{ '/assets/images/mae4272-design-sweep.png' | relative_url }}" alt="Grid of predicted mean power for 35 candidate rotors, with the selected 1600 rpm, tip speed ratio 6 design outlined">
   <figcaption>Predicted mean power across rotor speed and design tip speed ratio. Hatched designs exceed the brake's torque limit; the outlined cell is the design we built.</figcaption>
 </figure>
@@ -34,5 +40,5 @@ We measured power curves in a closed-loop wind tunnel by loading the rotor with 
 
 ### My Contribution
 
-I built the BEM model that predicted rotor power and torque, which we used to run the design sweep and set the final blade's chord, twist, and operating point. I also made the model's assumptions, including steady, uniform flow across the rotor and the airfoil lift and drag data, which I had to estimate because published measurements don't go down to Reynolds numbers this low. That airfoil estimate turned out to be the weak point, and it's the first thing I'd fix on a second blade.
+I built the BEM model that predicted rotor power and torque, which we used to run the design sweep and set the final blade's chord, twist, and operating point. I also made the model's assumptions, including steady, uniform flow across the rotor and the airfoil lift and drag data, which I had to estimate because published measurements don't go down to Reynolds numbers this low.
 
